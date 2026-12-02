@@ -1,0 +1,8 @@
+## Interface: 11200
+## Title: PingMonitor (MS & FPS)
+## Notes: Mostra o Ping em MS (Local/World), FPS, fontes e cores personalizáveis e telemetria.
+## Author: Leonardo
+## Version: 3.2
+## SavedVariables: PingMonitorDB
+
+PingMonitor.lua
